@@ -18,7 +18,7 @@ Treba voditi racuna da unete vrednost za geometriju formiraju smislen oblik. Tre
 * Thickness of Lifting Lug - t
   > Debljina lifting luga. Pretpostavka je da je ceo lug iste debljine.
 * Diameter of Hole in Lifting Lug - dh
-  > Precnih rupe u lugu.
+  > Precnik rupe u lugu. Nesme biti veci od w.
 * Radius of Semi-Circular Arc of Lifting Lug - r
   > Radijus vrha luga. Ukoliko je lug sa ravnim stranicama r=w/2. r nemoze biti vece od w/2 a ni manja od dh/2.
 * Height of Lug from bottom to Center of Hole - h
