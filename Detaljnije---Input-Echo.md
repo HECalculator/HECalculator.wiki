@@ -2,7 +2,7 @@ Input echo je prvi deo reporta. Ovde se nalaze svi ulazni podatci potrebni za pr
 
 ![image](https://user-images.githubusercontent.com/24853106/107152806-4204e900-696a-11eb-9ee3-544be0dfa67a.png)
 
-Treba voditi racuna da unete vrednost za geometriju formiraju smislen oblik. Treba spreciti moguce situacije gde je rupa izvan luga ili gde je lug premal za zadatu velicinu rupe.
+Treba voditi racuna da unete vrednost za geometriju formiraju smislen oblik. Treba spreciti moguce situacije gde je rupa izvan luga ili gde je lug premal za zadatu velicinu rupe. Takodje treba sreciti i ostale problematicne inpute.
 
 * Empty Weight of Vessel - W
   > Za inicijalnu verziju nije bitno.<br>
