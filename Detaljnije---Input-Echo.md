@@ -2,23 +2,35 @@ Input echo je prvi deo reporta. Ovde se nalaze svi ulazni podatci potrebni za pr
 
 ![image](https://user-images.githubusercontent.com/24853106/107152806-4204e900-696a-11eb-9ee3-544be0dfa67a.png)
 
+Treba voditi racuna da unete vrednost za geometriju formiraju smislen oblik. Treba spreciti moguce situacije gde je rupa izvan luga ili gde je lug premal za zadatu velicinu rupe.
+
 * Empty Weight of Vessel - W
   > Za inicijalnu verziju nije bitno.<br>
   > Kasnije se moze implementirati da se sile koje deluju na lifting lug (Along Vessel Axis, Normal to Vessel, Tangential to Vessel) racunaju iz ukupne tezine suda. U ovom slucaju ce biti potreban i ugao pod kojim se lifting lug nalazi u odnocu na pravac podizanja suda.
 * Lifting Lug Material
   > Za inicijalnu verziju nije bitno.<br>
-  > Ovaj podatak treba da se vuce iz baze podataka kada se implementira. Do tada je nepotreban.
+  > Ovaj podatak treba da se vuce iz baze podataka kada se implementira. Na osnovu njega bi trebalo da se dobije "Lifting Lug Yield Stress".
 * Lifting Lug Yield Stress - YIELD
   > Karakteristika materijala na osnovu koje se racuna koliki je dozvoljen napon u lifting lugu.<br>
   > Dozvoljeni napon se na kraju poredi sa izracunatim naponom cime se odreduje da li je geometrija lifting luga adekvatna.
 * Total Height of Lifting Lug - w
-  > Za inicijalnu verziju nije bitno.<br>
+  > Sirina lifting luga na mestu kontakta sa sudom. Ovo je ujedno i najveca sirina luga. Prema vrhu lug se moze suzavati ali ne i siriti.
 * Thickness of Lifting Lug - t
+  > Debljina lifting luga. Pretpostavka je da je ceo lug iste debljine.
 * Diameter of Hole in Lifting Lug - dh
+  > Precnih rupe u lugu.
 * Radius of Semi-Circular Arc of Lifting Lug - r
+  > Radijuv vrha luga. Ukoliko je lug sa ravnim stranicama r=w/2. r nemoze biti vece od w/2 a ni manja od dh/2.
 * Height of Lug from bottom to Center of Hole - h
+  > Udaljenost rupe od dna luga. Voditi racuna da rupa u potpunosti mora biti iznad dna luga.
 * Offset from Vessel OD to Center of Hole - off
+  > Koliko je rupa pomerene u odnosu na ivice luga mereno od jedne ivice. Ukoliko se rupa nalazi na sredini luga onda je off=w/2.<br>
+  > off nesme biti manje od 0 a ni vece od w.
 * Force Along Vessel Axis - Fax
+  > Aksijalna sila koja deluje na lug. Ova sila ima tendenciju da dno luga savije uzduz luga po njegovoj najjacoj osi.
 * Force Normal to Vessel - Fn
+  > Normalna sila ima tendenciju da lug cupa na gore.
 * Force Tangential to Vessel - Ft
+  > Sila koja deluje ustranu na lug preko njegove najslabije ose. Ova sila je najcesce oko 5% ukupne sile koja deluje.
 * Impact Factor - Impfac
+  > Faktor sigurnosti kojim se uvecavaju sve sile u proracunu. Nemoze biti manji od 1. Obicno je od 1.5 do 2.
