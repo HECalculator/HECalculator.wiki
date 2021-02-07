@@ -1,4 +1,4 @@
-[Home](Home) | [Detaljnije » Calculation](Detaljnije-»-Calculation) | [Detaljnije » Input Echo](Detaljnije-»-Input-Echo)<br>
+[Home](Home) | [Primer reporta](Primer-reporta) | [Detaljnije » Calculation](Detaljnije-»-Calculation) | [Detaljnije » Input Echo](Detaljnije-»-Input-Echo)<br>
 ***
 ![image](https://user-images.githubusercontent.com/24853106/107158401-f8c49180-6989-11eb-9a95-d7518981ba1e.png)
 
