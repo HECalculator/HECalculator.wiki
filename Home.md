@@ -4,8 +4,8 @@ Program treba da racuna da li su dimenzije lifting luga adekvatne za zadata opte
 
 U celosti treba ispratiti primer proracuna koji se nalazi [ovde](wiki/Primer-reporta "Primer proracuna").<br>
 Detalji o input echo se mogu naci [ovde](wiki/Detaljnije---Input-Echo "Detaljnije - Input-Echo").<br>
-Detalji o toku proracuna se nalazi [ovd](Detaljnije-»-Calculation)<br>
-Detalji o summary tables se nalazi [ovde](Detaljnije-»-Summary)
+Detalji o toku proracuna se nalazi [ovde](Detaljnije-»-Calculation).<br>
+Detalji o summary tables se nalazi [ovde](Detaljnije-»-Summary).
 
 
 Unos potrebnih podataka za racunicu treba da bude u SI jedinicam kao na primeru. U kasnijim implementacijama se moze uvesti da proracun i input zavisi od odabranih jedinica.
