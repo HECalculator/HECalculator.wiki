@@ -1,4 +1,4 @@
-[Home](Home) | [Primer reporta](Primer-reporta) | [Detaljnije » Input Echo](Detaljnije-»-Input-Echo)<br><br>
+[Generalno o programu](Generalno-o-programu) | [Primer reporta](Primer-reporta) | [Detaljnije » Input Echo](Detaljnije-»-Input-Echo)<br><br>
 ***
 ![image](https://user-images.githubusercontent.com/24853106/107156819-d712dc80-6980-11eb-87c8-86332c482d98.png)
 
