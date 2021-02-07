@@ -1,4 +1,4 @@
-Input echo je prvi deo reporta. Ovde se nalaze svi ulazni podatci potrebni za proracun.
+Input echo je prvi deo reporta. Ovde se nalaze prikazani svi ulazni podatci potrebni za proracun.
 
 ![image](https://user-images.githubusercontent.com/24853106/107152806-4204e900-696a-11eb-9ee3-544be0dfa67a.png)
 
@@ -24,7 +24,7 @@ Treba voditi racuna da unete vrednost za geometriju formiraju smislen oblik. Tre
 * Height of Lug from bottom to Center of Hole - h
   > Udaljenost rupe od dna luga. Voditi racuna da rupa u potpunosti mora biti iznad dna luga.
 * Offset from Vessel OD to Center of Hole - off
-  > Koliko je rupa pomerene u odnosu na ivice luga mereno od jedne ivice. Ukoliko se rupa nalazi na sredini luga onda je off=w/2.<br>
+  > Koliko je rupa pomerene u odnosu na ivice luga mereno od jedne ivice. Ukoliko se rupa nalazi na sredini luga onda je off=w/2.
   > off nesme biti manje od r a ni vece od w-r.
 * Force Along Vessel Axis - Fax
   > Aksijalna sila koja deluje na lug ima tendenciju da dno luga savije uzduz, po njegovoj najjacoj osi.
@@ -34,3 +34,5 @@ Treba voditi racuna da unete vrednost za geometriju formiraju smislen oblik. Tre
   > Sila koja deluje ustranu na lug preko njegove najslabije ose. Ova sila je najcesce oko 5% ukupne sile koja deluje.
 * Impact Factor - Impfac
   > Faktor sigurnosti kojim se uvecavaju sve sile u proracunu. Nemoze biti manji od 1. Obicno je od 1.5 do 2.
+
+![image](https://user-images.githubusercontent.com/24853106/107156143-cfe9cf80-697c-11eb-8150-8b2a7867fd6d.png)
