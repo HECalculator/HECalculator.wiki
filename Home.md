@@ -1,6 +1,8 @@
 # Generalno o programu
 Program treba da racuna da li su dimenzije lifting luga adekvatne za zadata opterecenja. U obzir treba uzeti i materijal lifting luga.
 
+![image](https://user-images.githubusercontent.com/24853106/107156760-8d29f680-6980-11eb-86f6-1572722fda09.png)
+
 U celosti treba ispratiti primer proracuna koji se nalazi [ovde](wiki/Primer-reporta "Primer proracuna").<br>
 Detalji o input echo se mogu naci [ovde](wiki/Detaljnije---Input-Echo "Detaljnije - Input-Echo").
 
