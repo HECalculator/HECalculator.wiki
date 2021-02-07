@@ -1,3 +1,4 @@
+[Home](wiki/Home) | [Home](wiki/Home)<br>
 Input echo je prvi deo reporta. Ovde se nalaze prikazani svi ulazni podatci potrebni za proracun.
 
 ![image](https://user-images.githubusercontent.com/24853106/107152806-4204e900-696a-11eb-9ee3-544be0dfa67a.png)
