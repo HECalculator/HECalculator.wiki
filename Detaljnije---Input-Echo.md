@@ -20,14 +20,14 @@ Treba voditi racuna da unete vrednost za geometriju formiraju smislen oblik. Tre
 * Diameter of Hole in Lifting Lug - dh
   > Precnih rupe u lugu.
 * Radius of Semi-Circular Arc of Lifting Lug - r
-  > Radijuv vrha luga. Ukoliko je lug sa ravnim stranicama r=w/2. r nemoze biti vece od w/2 a ni manja od dh/2.
+  > Radijus vrha luga. Ukoliko je lug sa ravnim stranicama r=w/2. r nemoze biti vece od w/2 a ni manja od dh/2.
 * Height of Lug from bottom to Center of Hole - h
   > Udaljenost rupe od dna luga. Voditi racuna da rupa u potpunosti mora biti iznad dna luga.
 * Offset from Vessel OD to Center of Hole - off
   > Koliko je rupa pomerene u odnosu na ivice luga mereno od jedne ivice. Ukoliko se rupa nalazi na sredini luga onda je off=w/2.<br>
-  > off nesme biti manje od 0 a ni vece od w.
+  > off nesme biti manje od r a ni vece od w-r.
 * Force Along Vessel Axis - Fax
-  > Aksijalna sila koja deluje na lug. Ova sila ima tendenciju da dno luga savije uzduz luga po njegovoj najjacoj osi.
+  > Aksijalna sila koja deluje na lug ima tendenciju da dno luga savije uzduz, po njegovoj najjacoj osi.
 * Force Normal to Vessel - Fn
   > Normalna sila ima tendenciju da lug cupa na gore.
 * Force Tangential to Vessel - Ft
