@@ -1,4 +1,4 @@
-[Home](Home) | [Primer reporta](Primer-reporta) | [Detaljnije » Calculation](Detaljnije-»-Calculation)<br>
+[Home](Home) | [Primer reporta](Primer-reporta) | [Detaljnije » Calculation](Detaljnije-»-Calculation) | [Detaljnije » Summary](Detaljnije-»-Summary)<br>
 ***
 Input echo je prvi deo reporta. Ovde se nalaze prikazani svi ulazni podatci potrebni za proracun.
 
