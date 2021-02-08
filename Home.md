@@ -9,3 +9,5 @@ Detalji o summary tables se nalazi [ovde](Detaljnije-»-Summary).
 
 
 Unos potrebnih podataka za racunicu treba da bude u SI jedinicam kao na primeru. U kasnijim implementacijama se moze uvesti da proracun i input zavisi od odabranih jedinica.
+
+Interface i report treba da su na Engleskom.
