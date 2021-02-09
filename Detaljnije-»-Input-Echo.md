@@ -2,7 +2,7 @@
 ***
 Input echo je prvi deo reporta. Ovde se nalaze prikazani svi ulazni podatci potrebni za proracun.
 
-![image](https://user-images.githubusercontent.com/24853106/107152806-4204e900-696a-11eb-9ee3-544be0dfa67a.png)
+![image](https://user-images.githubusercontent.com/24853106/107329044-e775a500-6aaf-11eb-8384-0e49bd36414a.png)
 
 Treba voditi racuna da unete vrednost za geometriju formiraju smislen oblik. Treba spreciti moguce situacije gde je rupa izvan luga ili gde je lug premal za zadatu velicinu rupe. Takodje treba sreciti i ostale problematicne inpute.
 
