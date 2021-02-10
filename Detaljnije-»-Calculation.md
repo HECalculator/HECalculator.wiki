@@ -1,6 +1,6 @@
 [Home](Home) | [Primer reporta](Primer-reporta) | [Detaljnije » Input Echo](Detaljnije-»-Input-Echo) | [Detaljnije » Summary](Detaljnije-»-Summary)<br>
 ***
-![image](https://user-images.githubusercontent.com/24853106/107432256-f9932a00-6b27-11eb-836e-cb7f33f491e0.png)
+![image](https://user-images.githubusercontent.com/24853106/107473949-c1b0d480-6b71-11eb-8691-784fae0ce301.png)
 
 Svaki deo racunice se sastoji iz 4 dela. Prvi deo opisuje tip proracuna ukratko. Sledeci deo daje generalnu formulu koja se koristi. Treci deo sadrzi zamenjene vrednosti u formulu. Poslednji deo prikazuje krajnji rezultat racunice.
 
