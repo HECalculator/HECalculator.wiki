@@ -1,4 +1,4 @@
- [Home](Home)<br><br>
+ [Home](Home)<br>
 Detaljnije o reportu<br>
  [Primer reporta](Primer-reporta)<br>
  [Calculation](Detaljnije-»-Calculation)<br>
