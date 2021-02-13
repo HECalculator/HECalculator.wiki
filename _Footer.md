@@ -1,1 +1,1 @@
-[Home](Home) | [Primer reporta](Primer-reporta) | [Detaljnije » Calculation](Detaljnije-»-Calculation) | [Detaljnije » Input Echo](Detaljnije-»-Input-Echo) | [Detaljnije » Summary](Detaljnije-»-Summary)
+[Home](Home)
