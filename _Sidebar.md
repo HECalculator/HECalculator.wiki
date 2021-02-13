@@ -1,5 +1,5 @@
 1. Main<br>
- [Home](Home)<br>
+ [1.1 Home](Home)<br>
 2. Detaljnije o reportu<br>
  [Primer reporta](Primer-reporta)<br>
  [Calculation](Detaljnije-»-Calculation)<br>
