@@ -10,4 +10,4 @@
   [4.2. Describe application](4.2.-Describe-application)<br>
   [4.3. Identify Objects](4.3.-Identify-Objects)<br>
   [4.4. Identify Responsibility](4.4.-Identify-Responsibility)<br>
-  [4.5. Class Diagram](4.5. Class Diagram)<br>
+  [4.5. Class Diagram](4.5.-Class-Diagram)<br>
