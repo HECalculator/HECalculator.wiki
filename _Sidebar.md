@@ -4,5 +4,5 @@
   [2.2. Input Echo](2.2.-Input-Echo)<br>
   [2.3. Calculation](2.3.-Calculation)<br>
   [2.4. Summary](2.4.-Summary)<br>
-3. Proceduralni kod<br>
-4. OOP kod<br>
+[3. Proceduralni kod](3.-Proceduralni-kod)<br>
+[4. OOP kod](4.-OOP-kod)<br>
