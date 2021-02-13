@@ -9,4 +9,4 @@
   [4.1. Gather requirements](4.1.-Gather-requirements)<br>
   [4.2. Describe application](4.2.-Describe-application)<br>
   [4.3. Identify Objects](4.3.-Identify-Objects)<br>
-  [4.4. Identify Responsibility](4.3.-Identify-Responsibility)<br>
+  [4.4. Identify Responsibility](4.4.-Identify-Responsibility)<br>
