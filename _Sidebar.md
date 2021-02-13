@@ -7,3 +7,4 @@
 [3. Proceduralni kod](3.-Proceduralni-kod)<br>
 [4. OOP kod](4.-OOP-kod)<br>
   [4.1. Gather requirements](4.1.-Gather-requirements)<br>
+  [4.2. Describe application](4.2.-Describe-application)<br>
