@@ -1,5 +1,4 @@
-1. Main<br>
- [1.1 Home](Home)<br>
+[1. Home](Home)<br>
 2. Detaljnije o reportu<br>
  [2.1 Primer reporta](Primer-reporta)<br>
  [2.2 Calculation](Detaljnije-»-Calculation)<br>
