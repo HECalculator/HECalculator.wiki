@@ -3,8 +3,8 @@ Program treba da racuna da li su dimenzije lifting luga adekvatne za zadata opte
 ![image](https://user-images.githubusercontent.com/24853106/107156760-8d29f680-6980-11eb-86f6-1572722fda09.png)
 
 U celosti treba ispratiti primer proracuna koji se nalazi [ovde](2.1.-Primer-reporta "2.1. Primer reporta").<br>
-Detalji o input echo se mogu naci [ovde](2.3.-Input-Echo "2.3. Input Echo").<br>
-Detalji o toku proracuna se nalazi [ovde](2.2.-Calculation "2.2. Calculation").<br>
+Detalji o input echo se mogu naci [ovde](2.2.-Input-Echo "2.2. Input Echo").<br>
+Detalji o toku proracuna se nalazi [ovde](2.3.-Calculation "2.3. Calculation").<br>
 Detalji o summary tables se nalazi [ovde](2.4.-Summary "2.4. Summary").
 
 
